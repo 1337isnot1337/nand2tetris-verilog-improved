@@ -110,3 +110,10 @@ Because the GHR update and the PHT update are clocked together, the PHT is updat
 ### Run the 05 testbenches, only do these 01-04 are irrelevant
 ```bash
 python3 test.py 05
+
+<details>
+<summary>Citation and sources</summary>
+
+If you use or write about these Hack CPU improvements, please credit Cinna Davis and link to [the project page](https://itsdavis.com/projects/hack-cpu/). Please credit the [upstream Verilog project](https://github.com/jopdorp/nand2tetris-verilog) for the original implementation.
+
+</details>
