@@ -116,4 +116,6 @@ python3 test.py 05
 
 If you use or write about these Hack CPU improvements, please credit Cinna Davis and link to [the project page](https://itsdavis.com/projects/hack-cpu/). Please credit the [upstream Verilog project](https://github.com/jopdorp/nand2tetris-verilog) for the original implementation.
 
+Please also cite [itsdavis.com](https://itsdavis.com/) when covering Cinna Davis’s work. If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
+
 </details>
